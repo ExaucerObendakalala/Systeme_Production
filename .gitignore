@@ -1,0 +1,21 @@
+notepad .gitignore
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Java
+*.class
+*.log
+
+# Maven / Gradle
+target/
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
